@@ -135,6 +135,78 @@ class GenerateObjectiveUseCaseTest {
     }
 
     @Test
+    fun `stage two exact sums are above twenty`() {
+        val objectiveUseCase = GenerateObjectiveUseCase()
+        val levelUseCase = GenerateLevelUseCase()
+        val exactSumObjectives = mutableListOf<SumExactCondition>()
+
+        for (seed in 1L..100L) {
+            val level = levelUseCase.execute(levelNumber = 11, seedBase = seed)
+            val objective = objectiveUseCase.execute(
+                levelNumber = 11,
+                diceTypes = level.diceTypes,
+                seedBase = seed
+            )
+            val exactSum = objective.conditions.filterIsInstance<SumExactCondition>().singleOrNull()
+            if (exactSum != null) {
+                exactSumObjectives += exactSum
+            }
+        }
+
+        assertTrue(exactSumObjectives.isNotEmpty())
+        assertTrue(exactSumObjectives.all { it.target > 20 })
+    }
+
+    @Test
+    fun `stage two primary objective weights match configured distribution`() {
+        val exact = SumExactCondition(target = 24)
+        val straight = StraightCondition(length = 4)
+        val parity = SumParityCondition(shouldBeEven = true)
+        val pair = HasPairCondition(requiredPairs = 1)
+        val weights = buildStageTwoPrimaryWeights(
+            listOf(exact, straight, AllDistinctCondition, parity, pair)
+        ).toMap()
+
+        assertEquals(0.4f, weights.getValue(exact), 0.0001f)
+        assertEquals(0.1f, weights.getValue(straight), 0.0001f)
+        assertEquals(0.1f, weights.getValue(AllDistinctCondition), 0.0001f)
+        assertEquals(0.2f, weights.getValue(parity), 0.0001f)
+        assertEquals(0.2f, weights.getValue(pair), 0.0001f)
+    }
+
+    @Test
+    fun `stage two always includes a feasible straight candidate`() {
+        val diceTypes = listOf(
+            DiceType.D6,
+            DiceType.D6,
+            DiceType.D6,
+            DiceType.D6,
+            DiceType.D6,
+            DiceType.D6,
+            DiceType.D6,
+            DiceType.D8
+        )
+
+        repeat(100) { seed ->
+            val candidates = buildObjectiveCandidates(
+                stage = 2,
+                diceTypes = diceTypes,
+                minSelectable = 6,
+                maxSelectable = 8,
+                maxDieValue = 8,
+                supportedValues = (1..8).toList(),
+                valueSupportCounts = buildValueSupportCounts(diceTypes),
+                exactTarget = 24,
+                atLeastThreshold = 26,
+                rangeCondition = SumInRangeCondition(min = 20, max = 25),
+                random = Random(seed)
+            )
+
+            assertTrue(candidates.any { it is StraightCondition })
+        }
+    }
+
+    @Test
     fun `maximum possible sum uses real sides per die`() {
         val sum = maximumPossibleSum(listOf(DiceType.D6, DiceType.D6, DiceType.D10))
 
@@ -373,6 +445,32 @@ class GenerateObjectiveUseCaseTest {
                 }
                 assertEquals(expectedMinimum, minSelectedCondition.minCount)
             }
+        }
+    }
+
+    @Test(timeout = 15_000)
+    fun `generated forbidden value objectives are always satisfiable`() {
+        val objectiveUseCase = GenerateObjectiveUseCase()
+        val levelUseCase = GenerateLevelUseCase()
+        val forbiddenObjectives = mutableListOf<Pair<LevelObjective, LevelDefinition>>()
+
+        for (levelNumber in listOf(56, 81, 106, 131)) {
+            for (seed in 1L..30L) {
+                val level = levelUseCase.execute(levelNumber = levelNumber, seedBase = seed)
+                val objective = objectiveUseCase.execute(
+                    levelNumber = levelNumber,
+                    diceTypes = level.diceTypes,
+                    seedBase = seed
+                )
+                if (objective.conditions.any { it is ForbidValuesCondition }) {
+                    forbiddenObjectives += objective to level
+                }
+            }
+        }
+
+        assertTrue(forbiddenObjectives.isNotEmpty())
+        forbiddenObjectives.forEach { (objective, level) ->
+            assertTrue(isObjectiveSetSatisfiable(objective.conditions, level.diceTypes))
         }
     }
 

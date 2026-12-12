@@ -641,15 +641,15 @@ class GameViewModelTest {
         repeat(2) {
             viewModel.onEvent(GameUiEvent.MinigamesAdCompleted)
         }
-        repeat(7) {
+        repeat(5) {
             viewModel.onEvent(GameUiEvent.OpenRandomMinigame)
             testDispatcher.scheduler.advanceUntilIdle()
             viewModel.onEvent(GameUiEvent.RefreshInventory)
         }
         testDispatcher.scheduler.advanceUntilIdle()
 
-        assertEquals(7, viewModel.uiState.value.minigamesPlayedSinceInterstitial)
-        assertEquals(2, viewModel.uiState.value.minigamesAvailable)
+        assertEquals(5, viewModel.uiState.value.minigamesPlayedSinceInterstitial)
+        assertEquals(4, viewModel.uiState.value.minigamesAvailable)
 
         val method = GameViewModel::class.java.getDeclaredMethod("handleLevelComplete")
         method.isAccessible = true
@@ -660,13 +660,13 @@ class GameViewModelTest {
 
         assertTrue(effects.any { it == GameUiEffect.ShowLevelInterstitialAd })
         assertEquals(1, viewModel.uiState.value.levelNumber)
-        assertEquals(2, viewModel.uiState.value.minigamesAvailable)
+        assertEquals(4, viewModel.uiState.value.minigamesAvailable)
 
         viewModel.onEvent(GameUiEvent.LevelInterstitialAdCompleted)
         testDispatcher.scheduler.advanceUntilIdle()
 
         assertEquals(2, viewModel.uiState.value.levelNumber)
-        assertEquals(4, viewModel.uiState.value.minigamesAvailable)
+        assertEquals(6, viewModel.uiState.value.minigamesAvailable)
         assertEquals(0, viewModel.uiState.value.minigamesPlayedSinceInterstitial)
         collector.cancel()
     }

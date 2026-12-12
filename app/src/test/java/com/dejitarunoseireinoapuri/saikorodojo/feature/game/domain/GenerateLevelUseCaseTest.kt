@@ -16,18 +16,20 @@ class GenerateLevelUseCaseTest {
     }
 
     @Test
-    fun `first stage ends at level fifteen then increases every twenty five levels`() {
-        assertEquals(1, stageForLevel(15))
-        assertEquals(2, stageForLevel(16))
-        assertEquals(2, stageForLevel(40))
-        assertEquals(3, stageForLevel(41))
+    fun `first stage ends at ten and second stage spans levels eleven to thirty`() {
+        assertEquals(1, stageForLevel(10))
+        assertEquals(2, stageForLevel(11))
+        assertEquals(2, stageForLevel(30))
+        assertEquals(3, stageForLevel(31))
+        assertEquals(3, stageForLevel(55))
+        assertEquals(4, stageForLevel(56))
     }
 
     @Test
     fun `dice count scales by updated stage thresholds`() {
-        val stageTwo = useCase.execute(levelNumber = 16, seedBase = 10L)
-        val stageThree = useCase.execute(levelNumber = 41, seedBase = 10L)
-        val stageFive = useCase.execute(levelNumber = 91, seedBase = 10L)
+        val stageTwo = useCase.execute(levelNumber = 11, seedBase = 10L)
+        val stageThree = useCase.execute(levelNumber = 31, seedBase = 10L)
+        val stageFive = useCase.execute(levelNumber = 81, seedBase = 10L)
 
         assertEquals(8, stageTwo.diceCount)
         assertEquals(11, stageThree.diceCount)

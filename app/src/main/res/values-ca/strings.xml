@@ -1,6 +1,6 @@
 <resources>
-    <string name="app_name">Dice Deck</string>
-    <string name="game_title">Dice Deck</string>
+    <string name="app_name">DiceDeck</string>
+    <string name="game_title">DiceDeck</string>
     <string name="play">Jugar</string>
     <string name="rules">Regles</string>
     <string name="menu_continue_title">Continuar la partida?</string>
@@ -16,6 +16,8 @@
     <string name="settings_screen_title">Ajustos</string>
     <string name="settings_screen_back">Enrere</string>
     <string name="settings_manage_ads_button">Gestiona les opcions d\'anuncis</string>
+    <string name="settings_privacy_policy_button">Política de privacitat</string>
+    <string name="privacy_policy_url">https://sites.google.com/d/1X6BM8_FR_F42BMsHxqft7Mv8KH5eRGIy/p/1jD0G4J2w6TVaBQib3IEYqaGsWlEPPjj8/edit</string>
     <string name="ads_notice_message">Perquè l\'app continuï sent gratuïta mostrem anuncis. Ara s\'obriran les opcions de privacitat i publicitat exigides a la teva regió perquè triïs les teves preferències.</string>
     <string name="ads_notice_accept">Acceptar</string>
     <string name="cd_dice_face">Cara del dau %1$d</string>

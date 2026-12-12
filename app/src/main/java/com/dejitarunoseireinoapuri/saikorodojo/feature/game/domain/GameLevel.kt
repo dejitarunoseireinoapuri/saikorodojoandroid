@@ -231,9 +231,14 @@ class GenerateObjectiveUseCase {
         ).coerceIn(1, diceCount)
         val minimumPossibleSum = minSelectable
         val maximumPossibleSum = maximumPossibleSum(diceTypes)
+        val minimumExactSum = if (stage == 2) {
+            maxOf(minimumPossibleSum, STAGE_TWO_MIN_EXACT_SUM).coerceAtMost(maximumPossibleSum)
+        } else {
+            minimumPossibleSum
+        }
         val sumDifficultyFactor = (stage - 1).coerceAtLeast(0)
         val exactTarget = buildRandomExactTarget(
-            minimumPossibleSum = minimumPossibleSum,
+            minimumPossibleSum = minimumExactSum,
             maximumPossibleSum = maximumPossibleSum,
             sumDifficultyFactor = sumDifficultyFactor,
             random = random
@@ -270,7 +275,11 @@ class GenerateObjectiveUseCase {
             else -> 3
         }
         repeat(OBJECTIVE_GENERATION_MAX_ATTEMPTS) {
-            val primaryCondition = selectPrimaryCondition(candidates, random)
+            val primaryCondition = selectPrimaryCondition(
+                candidates = candidates,
+                stage = stage,
+                random = random
+            )
             val selectedConditions = buildList {
                 add(primaryCondition)
                 candidates
@@ -321,9 +330,50 @@ private fun buildDeterministicFallbackObjective(
 
 internal fun selectPrimaryCondition(
     candidates: List<ObjectiveCondition>,
+    stage: Int = 1,
     random: Random
 ): ObjectiveCondition {
-    return candidates.random(random)
+    if (stage != 2) return candidates.random(random)
+
+    val weightedCandidates = buildStageTwoPrimaryWeights(candidates)
+    val target = random.nextFloat() * weightedCandidates.sumOf { it.second.toDouble() }.toFloat()
+    var cumulativeWeight = 0f
+    weightedCandidates.forEach { (condition, weight) ->
+        cumulativeWeight += weight
+        if (target < cumulativeWeight) return condition
+    }
+    return weightedCandidates.last().first
+}
+
+internal fun buildStageTwoPrimaryWeights(
+    candidates: List<ObjectiveCondition>
+): List<Pair<ObjectiveCondition, Float>> {
+    val exactSumCandidates = candidates.filterIsInstance<SumExactCondition>()
+    val straightCandidates = candidates.filterIsInstance<StraightCondition>()
+    val allDistinctCandidates = candidates.filter { it is AllDistinctCondition }
+    val preferredCandidates = exactSumCandidates + straightCandidates + allDistinctCandidates
+    val remainingCandidates = candidates.filterNot { it in preferredCandidates }
+    val reservedWeight =
+        (if (exactSumCandidates.isNotEmpty()) STAGE_TWO_EXACT_SUM_PROBABILITY else 0f) +
+            (if (straightCandidates.isNotEmpty()) STAGE_TWO_STRAIGHT_PROBABILITY else 0f) +
+            (if (allDistinctCandidates.isNotEmpty()) STAGE_TWO_ALL_DISTINCT_PROBABILITY else 0f)
+    val remainingWeight = (1f - reservedWeight).coerceAtLeast(0f)
+
+    return buildList {
+        addDistributedWeights(exactSumCandidates, STAGE_TWO_EXACT_SUM_PROBABILITY)
+        addDistributedWeights(straightCandidates, STAGE_TWO_STRAIGHT_PROBABILITY)
+        addDistributedWeights(allDistinctCandidates, STAGE_TWO_ALL_DISTINCT_PROBABILITY)
+        addDistributedWeights(remainingCandidates, remainingWeight)
+    }
+}
+
+private fun MutableList<Pair<ObjectiveCondition, Float>>.addDistributedWeights(
+    conditions: List<ObjectiveCondition>,
+    totalWeight: Float
+) {
+    if (conditions.isEmpty()) return
+    val weightPerCondition = totalWeight / conditions.size
+    conditions.forEach { condition -> add(condition to weightPerCondition) }
 }
 
 internal fun buildObjectiveCandidates(
@@ -376,12 +426,11 @@ internal fun buildObjectiveCandidates(
     }
 
     if (stage >= 2 && maxDieValue >= 3) {
-        val straightLength = random.nextInt(
-            from = minStraightLength,
-            until = (maxStraightLength + 1).coerceAtLeast(minStraightLength + 1)
-        )
-        if (isStraightFeasible(diceTypes = diceTypes, length = straightLength, forbiddenValues = emptySet())) {
-            candidates.add(StraightCondition(length = straightLength))
+        val feasibleStraightLengths = (minStraightLength..maxStraightLength).filter { length ->
+            isStraightFeasible(diceTypes = diceTypes, length = length, forbiddenValues = emptySet())
+        }
+        if (feasibleStraightLengths.isNotEmpty()) {
+            candidates.add(StraightCondition(length = feasibleStraightLengths.random(random)))
         }
         candidates.add(
             AtLeastParityCountCondition(
@@ -485,6 +534,10 @@ private fun isSelectionSatisfiable(
     val sumLowerBound = resolveSumLowerBound(conditions)
     val sumUpperBound = resolveSumUpperBound(conditions)
     val requiredExactSum = conditions.filterIsInstance<SumExactCondition>().firstOrNull()?.target
+    val forbiddenValues = conditions
+        .filterIsInstance<ForbidValuesCondition>()
+        .flatMapTo(mutableSetOf()) { it.values }
+    if (selectedSides.any { sides -> (1..sides).all { it in forbiddenValues } }) return false
     val nodeBudget = SearchBudget(maxNodes = 250_000)
     val values = IntArray(selectedSides.size)
 
@@ -497,6 +550,7 @@ private fun isSelectionSatisfiable(
         val remainingMin = selectedSides.size - (index + 1)
         val remainingMax = selectedSides.drop(index + 1).sum()
         for (value in 1..selectedSides[index]) {
+            if (value in forbiddenValues) continue
             val nextSum = currentSum + value
             if (nextSum + remainingMin > sumUpperBound) continue
             if (nextSum + remainingMax < sumLowerBound) continue
@@ -823,15 +877,23 @@ fun stageForLevel(levelNumber: Int): Int {
     if (levelNumber <= FIRST_STAGE_END_LEVEL) {
         return 1
     }
-    return ((levelNumber - (FIRST_STAGE_END_LEVEL + 1)) / LEVELS_PER_STAGE_AFTER_FIRST) + 2
+    if (levelNumber <= SECOND_STAGE_END_LEVEL) {
+        return 2
+    }
+    return ((levelNumber - (SECOND_STAGE_END_LEVEL + 1)) / LEVELS_PER_STAGE_AFTER_SECOND) + 3
 }
 
-private const val FIRST_STAGE_END_LEVEL = 15
-private const val LEVELS_PER_STAGE_AFTER_FIRST = 25
+private const val FIRST_STAGE_END_LEVEL = 10
+private const val SECOND_STAGE_END_LEVEL = 30
+private const val LEVELS_PER_STAGE_AFTER_SECOND = 25
 private const val MIN_DICE = 5
 private const val DICE_INCREMENT = 3
 private const val MAX_DICE = 20
 private const val OBJECTIVE_GENERATION_MAX_ATTEMPTS = 40
+private const val STAGE_TWO_MIN_EXACT_SUM = 21
+private const val STAGE_TWO_EXACT_SUM_PROBABILITY = 0.4f
+private const val STAGE_TWO_STRAIGHT_PROBABILITY = 0.1f
+private const val STAGE_TWO_ALL_DISTINCT_PROBABILITY = 0.1f
 
 private fun valueCounts(values: List<Int>): Map<Int, Int> {
     return values.groupingBy { it }.eachCount()

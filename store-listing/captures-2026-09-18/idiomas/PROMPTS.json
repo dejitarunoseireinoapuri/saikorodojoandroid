@@ -1,0 +1,605 @@
+{
+  "method": "Built-in imagegen text-localization; phone English scenes09/10 reuse user-approved previews.",
+  "jobs": [
+    {
+      "id": "ingles/phone/01_dados_sin_seleccionar",
+      "lang": "ingles",
+      "profile": "phone",
+      "scene": 1,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/01_dados_sin_seleccionar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/phone/01_dados_sin_seleccionar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Minijuegos\" -> \"Minigames\"\n\"Gana tres minijuegos\" -> \"Win three minigames\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/phone/01_dados_sin_seleccionar",
+      "lang": "catalan",
+      "profile": "phone",
+      "scene": 1,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/01_dados_sin_seleccionar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/phone/01_dados_sin_seleccionar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Minijuegos\" -> \"Minijocs\"\n\"Gana tres minijuegos\" -> \"Guanya tres minijocs\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/phone/02_dados_seleccionados",
+      "lang": "ingles",
+      "profile": "phone",
+      "scene": 2,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/02_dados_seleccionados.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/phone/02_dados_seleccionados.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Minijuegos\" -> \"Minigames\"\n\"Gana tres minijuegos\" -> \"Win three minigames\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/phone/02_dados_seleccionados",
+      "lang": "catalan",
+      "profile": "phone",
+      "scene": 2,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/02_dados_seleccionados.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/phone/02_dados_seleccionados.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Minijuegos\" -> \"Minijocs\"\n\"Gana tres minijuegos\" -> \"Guanya tres minijocs\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/phone/03_carta_centrada",
+      "lang": "ingles",
+      "profile": "phone",
+      "scene": 3,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/03_carta_centrada.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/phone/03_carta_centrada.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Minijuegos\" -> \"Minigames\"\n\"Gana tres minijuegos\" -> \"Win three minigames\"\n\"Ajustar ±1\" -> \"Adjust ±1\"\n\"Aumenta o reduce el valor de un dado en 1\" -> \"Increase or decrease a die's value by 1\"\n\"Usar\" -> \"Use\"\nKeep the centered card in front of the mat and the partially cropped bottom cards exactly as in the original. Wrap the translated description only within the same box, with the same thin font.\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/phone/03_carta_centrada",
+      "lang": "catalan",
+      "profile": "phone",
+      "scene": 3,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/03_carta_centrada.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/phone/03_carta_centrada.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Minijuegos\" -> \"Minijocs\"\n\"Gana tres minijuegos\" -> \"Guanya tres minijocs\"\n\"Ajustar ±1\" -> \"Ajustar ±1\"\n\"Aumenta o reduce el valor de un dado en 1\" -> \"Augmenta o redueix el valor d'un dau en 1\"\n\"Usar\" -> \"Utilitza\"\nKeep the centered card in front of the mat and the partially cropped bottom cards exactly as in the original. Wrap the translated description only within the same box, with the same thin font.\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/phone/04_dados_de_eleccion",
+      "lang": "ingles",
+      "profile": "phone",
+      "scene": 4,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/04_dados_de_eleccion.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/phone/04_dados_de_eleccion.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Selecciona un dado para modificar\" -> \"Select a die to modify\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/phone/04_dados_de_eleccion",
+      "lang": "catalan",
+      "profile": "phone",
+      "scene": 4,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/04_dados_de_eleccion.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/phone/04_dados_de_eleccion.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Selecciona un dado para modificar\" -> \"Selecciona un dau per modificar-lo\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/phone/05_blackjack",
+      "lang": "ingles",
+      "profile": "phone",
+      "scene": 5,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/05_blackjack.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/phone/05_blackjack.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Puntuación de la banca: 11\" -> \"Dealer's score: 11\"\n\"Plantarse\" -> \"Stand\"\n\"Pedir\" -> \"Hit\"\n\"Tu puntuación: 18\" -> \"Your score: 18\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/phone/05_blackjack",
+      "lang": "catalan",
+      "profile": "phone",
+      "scene": 5,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/05_blackjack.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/phone/05_blackjack.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Puntuación de la banca: 11\" -> \"Puntuació de la banca: 11\"\n\"Plantarse\" -> \"Plantar-se\"\n\"Pedir\" -> \"Demanar\"\n\"Tu puntuación: 18\" -> \"La teva puntuació: 18\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/phone/06_par_o_impar",
+      "lang": "ingles",
+      "profile": "phone",
+      "scene": 6,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/06_par_o_impar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/phone/06_par_o_impar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Par o impar\" -> \"Even or odd\"\n\"Ronda 2 de 7\" -> \"Round 2 of 7\"\n\"Aciertos: 1 de 3\" -> \"Correct: 1 of 3\"\n\"Par\" -> \"Even\"\n\"Impar\" -> \"Odd\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/phone/06_par_o_impar",
+      "lang": "catalan",
+      "profile": "phone",
+      "scene": 6,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/06_par_o_impar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/phone/06_par_o_impar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Par o impar\" -> \"Parell o senar\"\n\"Ronda 2 de 7\" -> \"Ronda 2 de 7\"\n\"Aciertos: 1 de 3\" -> \"Encerts: 1 de 3\"\n\"Par\" -> \"Parell\"\n\"Impar\" -> \"Senar\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/phone/07_secuencia",
+      "lang": "ingles",
+      "profile": "phone",
+      "scene": 7,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/07_secuencia.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/phone/07_secuencia.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Secuencia\" -> \"Sequence\"\n\"Ronda 2 de 5\" -> \"Round 2 of 5\"\n\"Descartar\" -> \"Discard\"\n\"Guardar\" -> \"Keep\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/phone/07_secuencia",
+      "lang": "catalan",
+      "profile": "phone",
+      "scene": 7,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/07_secuencia.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/phone/07_secuencia.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Secuencia\" -> \"Seqüència\"\n\"Ronda 2 de 5\" -> \"Ronda 2 de 5\"\n\"Descartar\" -> \"Descartar\"\n\"Guardar\" -> \"Guardar\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/phone/08_superior_o_inferior",
+      "lang": "ingles",
+      "profile": "phone",
+      "scene": 8,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/08_superior_o_inferior.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/phone/08_superior_o_inferior.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Higher or lower\"\n\"Ronda 1 de 3\" -> \"Round 1 of 3\"\n\"Inferior\" -> \"Lower\"\n\"Superior\" -> \"Higher\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/phone/08_superior_o_inferior",
+      "lang": "catalan",
+      "profile": "phone",
+      "scene": 8,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/08_superior_o_inferior.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/phone/08_superior_o_inferior.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Superior o inferior\"\n\"Ronda 1 de 3\" -> \"Ronda 1 de 3\"\n\"Inferior\" -> \"Inferior\"\n\"Superior\" -> \"Superior\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/phone/09_pantalla_inicial",
+      "lang": "ingles",
+      "profile": "phone",
+      "scene": 9,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/09_pantalla_inicial.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/phone/09_pantalla_inicial.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Jugar\" -> \"Play\"\n\"Reglas\" -> \"Rules\"\n\nAll other visuals unchanged.",
+      "status": "approved-existing"
+    },
+    {
+      "id": "catalan/phone/09_pantalla_inicial",
+      "lang": "catalan",
+      "profile": "phone",
+      "scene": 9,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/09_pantalla_inicial.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/phone/09_pantalla_inicial.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Jugar\" -> \"Jugar\"\n\"Reglas\" -> \"Regles\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/phone/10_cartas_ganadas",
+      "lang": "ingles",
+      "profile": "phone",
+      "scene": 10,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/10_cartas_ganadas.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/phone/10_cartas_ganadas.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Higher or lower\"\n\"¡Enhorabuena!\" -> \"Congratulations!\"\n\"Has ganado cartas\" -> \"You won cards\"\n\"Relanzar uno\" -> \"Reroll one\"\n\"Elige un dado y vuelve a lanzarlo\" -> \"Choose a die and roll it again\"\n\"Continuar\" -> \"Continue\"\nKeep three overlapping reward cards. Translate only the visible foreground card, leave partially occluded cards occluded.\nAll other visuals unchanged.",
+      "status": "approved-existing"
+    },
+    {
+      "id": "catalan/phone/10_cartas_ganadas",
+      "lang": "catalan",
+      "profile": "phone",
+      "scene": 10,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/phone/10_cartas_ganadas.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/phone/10_cartas_ganadas.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1440x2880, aspect ratio 1:2, and this exact phone UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Superior o inferior\"\n\"¡Enhorabuena!\" -> \"Enhorabona!\"\n\"Has ganado cartas\" -> \"Has guanyat cartes\"\n\"Relanzar uno\" -> \"Rellançar un dau\"\n\"Elige un dado y vuelve a lanzarlo\" -> \"Tria un dau i torna'l a tirar\"\n\"Continuar\" -> \"Continuar\"\nKeep three overlapping reward cards. Translate only the visible foreground card, leave partially occluded cards occluded.\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-7/01_dados_sin_seleccionar",
+      "lang": "ingles",
+      "profile": "tablet-7",
+      "scene": 1,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/01_dados_sin_seleccionar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-7/01_dados_sin_seleccionar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Minijuegos\" -> \"Minigames\"\n\"Gana tres minijuegos\" -> \"Win three minigames\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-7/01_dados_sin_seleccionar",
+      "lang": "catalan",
+      "profile": "tablet-7",
+      "scene": 1,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/01_dados_sin_seleccionar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-7/01_dados_sin_seleccionar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Minijuegos\" -> \"Minijocs\"\n\"Gana tres minijuegos\" -> \"Guanya tres minijocs\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-7/02_dados_seleccionados",
+      "lang": "ingles",
+      "profile": "tablet-7",
+      "scene": 2,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/02_dados_seleccionados.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-7/02_dados_seleccionados.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Minijuegos\" -> \"Minigames\"\n\"Gana tres minijuegos\" -> \"Win three minigames\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-7/02_dados_seleccionados",
+      "lang": "catalan",
+      "profile": "tablet-7",
+      "scene": 2,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/02_dados_seleccionados.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-7/02_dados_seleccionados.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Minijuegos\" -> \"Minijocs\"\n\"Gana tres minijuegos\" -> \"Guanya tres minijocs\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-7/03_carta_centrada",
+      "lang": "ingles",
+      "profile": "tablet-7",
+      "scene": 3,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/03_carta_centrada.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-7/03_carta_centrada.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Minijuegos\" -> \"Minigames\"\n\"Gana tres minijuegos\" -> \"Win three minigames\"\n\"Ajustar ±1\" -> \"Adjust ±1\"\n\"Aumenta o reduce el valor de un dado en 1\" -> \"Increase or decrease a die's value by 1\"\n\"Usar\" -> \"Use\"\nKeep the centered card in front of the mat and the partially cropped bottom cards exactly as in the original. Wrap the translated description only within the same box, with the same thin font.\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-7/03_carta_centrada",
+      "lang": "catalan",
+      "profile": "tablet-7",
+      "scene": 3,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/03_carta_centrada.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-7/03_carta_centrada.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Minijuegos\" -> \"Minijocs\"\n\"Gana tres minijuegos\" -> \"Guanya tres minijocs\"\n\"Ajustar ±1\" -> \"Ajustar ±1\"\n\"Aumenta o reduce el valor de un dado en 1\" -> \"Augmenta o redueix el valor d'un dau en 1\"\n\"Usar\" -> \"Utilitza\"\nKeep the centered card in front of the mat and the partially cropped bottom cards exactly as in the original. Wrap the translated description only within the same box, with the same thin font.\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-7/04_dados_de_eleccion",
+      "lang": "ingles",
+      "profile": "tablet-7",
+      "scene": 4,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/04_dados_de_eleccion.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-7/04_dados_de_eleccion.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Selecciona un dado para modificar\" -> \"Select a die to modify\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-7/04_dados_de_eleccion",
+      "lang": "catalan",
+      "profile": "tablet-7",
+      "scene": 4,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/04_dados_de_eleccion.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-7/04_dados_de_eleccion.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Selecciona un dado para modificar\" -> \"Selecciona un dau per modificar-lo\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-7/05_blackjack",
+      "lang": "ingles",
+      "profile": "tablet-7",
+      "scene": 5,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/05_blackjack.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-7/05_blackjack.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Puntuación de la banca: 11\" -> \"Dealer's score: 11\"\n\"Plantarse\" -> \"Stand\"\n\"Pedir\" -> \"Hit\"\n\"Tu puntuación: 18\" -> \"Your score: 18\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-7/05_blackjack",
+      "lang": "catalan",
+      "profile": "tablet-7",
+      "scene": 5,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/05_blackjack.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-7/05_blackjack.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Puntuación de la banca: 11\" -> \"Puntuació de la banca: 11\"\n\"Plantarse\" -> \"Plantar-se\"\n\"Pedir\" -> \"Demanar\"\n\"Tu puntuación: 18\" -> \"La teva puntuació: 18\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-7/06_par_o_impar",
+      "lang": "ingles",
+      "profile": "tablet-7",
+      "scene": 6,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/06_par_o_impar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-7/06_par_o_impar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Par o impar\" -> \"Even or odd\"\n\"Ronda 2 de 7\" -> \"Round 2 of 7\"\n\"Aciertos: 1 de 3\" -> \"Correct: 1 of 3\"\n\"Par\" -> \"Even\"\n\"Impar\" -> \"Odd\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-7/06_par_o_impar",
+      "lang": "catalan",
+      "profile": "tablet-7",
+      "scene": 6,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/06_par_o_impar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-7/06_par_o_impar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Par o impar\" -> \"Parell o senar\"\n\"Ronda 2 de 7\" -> \"Ronda 2 de 7\"\n\"Aciertos: 1 de 3\" -> \"Encerts: 1 de 3\"\n\"Par\" -> \"Parell\"\n\"Impar\" -> \"Senar\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-7/07_secuencia",
+      "lang": "ingles",
+      "profile": "tablet-7",
+      "scene": 7,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/07_secuencia.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-7/07_secuencia.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Secuencia\" -> \"Sequence\"\n\"Ronda 2 de 5\" -> \"Round 2 of 5\"\n\"Descartar\" -> \"Discard\"\n\"Guardar\" -> \"Keep\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-7/07_secuencia",
+      "lang": "catalan",
+      "profile": "tablet-7",
+      "scene": 7,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/07_secuencia.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-7/07_secuencia.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Secuencia\" -> \"Seqüència\"\n\"Ronda 2 de 5\" -> \"Ronda 2 de 5\"\n\"Descartar\" -> \"Descartar\"\n\"Guardar\" -> \"Guardar\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-7/08_superior_o_inferior",
+      "lang": "ingles",
+      "profile": "tablet-7",
+      "scene": 8,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/08_superior_o_inferior.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-7/08_superior_o_inferior.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Higher or lower\"\n\"Ronda 1 de 3\" -> \"Round 1 of 3\"\n\"Inferior\" -> \"Lower\"\n\"Superior\" -> \"Higher\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-7/08_superior_o_inferior",
+      "lang": "catalan",
+      "profile": "tablet-7",
+      "scene": 8,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/08_superior_o_inferior.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-7/08_superior_o_inferior.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Superior o inferior\"\n\"Ronda 1 de 3\" -> \"Ronda 1 de 3\"\n\"Inferior\" -> \"Inferior\"\n\"Superior\" -> \"Superior\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-7/09_pantalla_inicial",
+      "lang": "ingles",
+      "profile": "tablet-7",
+      "scene": 9,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/09_pantalla_inicial.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-7/09_pantalla_inicial.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Jugar\" -> \"Play\"\n\"Reglas\" -> \"Rules\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-7/09_pantalla_inicial",
+      "lang": "catalan",
+      "profile": "tablet-7",
+      "scene": 9,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/09_pantalla_inicial.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-7/09_pantalla_inicial.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Jugar\" -> \"Jugar\"\n\"Reglas\" -> \"Regles\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-7/10_cartas_ganadas",
+      "lang": "ingles",
+      "profile": "tablet-7",
+      "scene": 10,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/10_cartas_ganadas.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-7/10_cartas_ganadas.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Higher or lower\"\n\"¡Enhorabuena!\" -> \"Congratulations!\"\n\"Has ganado cartas\" -> \"You won cards\"\n\"Relanzar uno\" -> \"Reroll one\"\n\"Elige un dado y vuelve a lanzarlo\" -> \"Choose a die and roll it again\"\n\"Continuar\" -> \"Continue\"\nKeep three overlapping reward cards. Translate only the visible foreground card, leave partially occluded cards occluded.\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-7/10_cartas_ganadas",
+      "lang": "catalan",
+      "profile": "tablet-7",
+      "scene": 10,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-7/10_cartas_ganadas.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-7/10_cartas_ganadas.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1200x1920, aspect ratio 5:8, and this exact tablet-7 UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Superior o inferior\"\n\"¡Enhorabuena!\" -> \"Enhorabona!\"\n\"Has ganado cartas\" -> \"Has guanyat cartes\"\n\"Relanzar uno\" -> \"Rellançar un dau\"\n\"Elige un dado y vuelve a lanzarlo\" -> \"Tria un dau i torna'l a tirar\"\n\"Continuar\" -> \"Continuar\"\nKeep three overlapping reward cards. Translate only the visible foreground card, leave partially occluded cards occluded.\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-10/01_dados_sin_seleccionar",
+      "lang": "ingles",
+      "profile": "tablet-10",
+      "scene": 1,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/01_dados_sin_seleccionar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-10/01_dados_sin_seleccionar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Minijuegos\" -> \"Minigames\"\n\"Gana tres minijuegos\" -> \"Win three minigames\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-10/01_dados_sin_seleccionar",
+      "lang": "catalan",
+      "profile": "tablet-10",
+      "scene": 1,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/01_dados_sin_seleccionar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-10/01_dados_sin_seleccionar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Minijuegos\" -> \"Minijocs\"\n\"Gana tres minijuegos\" -> \"Guanya tres minijocs\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-10/02_dados_seleccionados",
+      "lang": "ingles",
+      "profile": "tablet-10",
+      "scene": 2,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/02_dados_seleccionados.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-10/02_dados_seleccionados.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Minijuegos\" -> \"Minigames\"\n\"Gana tres minijuegos\" -> \"Win three minigames\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-10/02_dados_seleccionados",
+      "lang": "catalan",
+      "profile": "tablet-10",
+      "scene": 2,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/02_dados_seleccionados.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-10/02_dados_seleccionados.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Minijuegos\" -> \"Minijocs\"\n\"Gana tres minijuegos\" -> \"Guanya tres minijocs\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-10/03_carta_centrada",
+      "lang": "ingles",
+      "profile": "tablet-10",
+      "scene": 3,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/03_carta_centrada.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-10/03_carta_centrada.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Minijuegos\" -> \"Minigames\"\n\"Gana tres minijuegos\" -> \"Win three minigames\"\n\"Ajustar ±1\" -> \"Adjust ±1\"\n\"Aumenta o reduce el valor de un dado en 1\" -> \"Increase or decrease a die's value by 1\"\n\"Usar\" -> \"Use\"\nKeep the centered card in front of the mat and the partially cropped bottom cards exactly as in the original. Wrap the translated description only within the same box, with the same thin font.\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-10/03_carta_centrada",
+      "lang": "catalan",
+      "profile": "tablet-10",
+      "scene": 3,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/03_carta_centrada.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-10/03_carta_centrada.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Minijuegos\" -> \"Minijocs\"\n\"Gana tres minijuegos\" -> \"Guanya tres minijocs\"\n\"Ajustar ±1\" -> \"Ajustar ±1\"\n\"Aumenta o reduce el valor de un dado en 1\" -> \"Augmenta o redueix el valor d'un dau en 1\"\n\"Usar\" -> \"Utilitza\"\nKeep the centered card in front of the mat and the partially cropped bottom cards exactly as in the original. Wrap the translated description only within the same box, with the same thin font.\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-10/04_dados_de_eleccion",
+      "lang": "ingles",
+      "profile": "tablet-10",
+      "scene": 4,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/04_dados_de_eleccion.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-10/04_dados_de_eleccion.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Level 16\"\n\"3 valores distintos\" -> \"3 different values\"\n\"Mínimo 5 dados\" -> \"At least 5 dice\"\n\"Selecciona un dado para modificar\" -> \"Select a die to modify\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-10/04_dados_de_eleccion",
+      "lang": "catalan",
+      "profile": "tablet-10",
+      "scene": 4,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/04_dados_de_eleccion.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-10/04_dados_de_eleccion.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Nivel 16\" -> \"Nivell 16\"\n\"3 valores distintos\" -> \"3 valors diferents\"\n\"Mínimo 5 dados\" -> \"Mínim 5 daus\"\n\"Selecciona un dado para modificar\" -> \"Selecciona un dau per modificar-lo\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-10/05_blackjack",
+      "lang": "ingles",
+      "profile": "tablet-10",
+      "scene": 5,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/05_blackjack.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-10/05_blackjack.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Puntuación de la banca: 11\" -> \"Dealer's score: 11\"\n\"Plantarse\" -> \"Stand\"\n\"Pedir\" -> \"Hit\"\n\"Tu puntuación: 18\" -> \"Your score: 18\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-10/05_blackjack",
+      "lang": "catalan",
+      "profile": "tablet-10",
+      "scene": 5,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/05_blackjack.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-10/05_blackjack.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Puntuación de la banca: 11\" -> \"Puntuació de la banca: 11\"\n\"Plantarse\" -> \"Plantar-se\"\n\"Pedir\" -> \"Demanar\"\n\"Tu puntuación: 18\" -> \"La teva puntuació: 18\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-10/06_par_o_impar",
+      "lang": "ingles",
+      "profile": "tablet-10",
+      "scene": 6,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/06_par_o_impar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-10/06_par_o_impar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Par o impar\" -> \"Even or odd\"\n\"Ronda 2 de 7\" -> \"Round 2 of 7\"\n\"Aciertos: 1 de 3\" -> \"Correct: 1 of 3\"\n\"Par\" -> \"Even\"\n\"Impar\" -> \"Odd\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-10/06_par_o_impar",
+      "lang": "catalan",
+      "profile": "tablet-10",
+      "scene": 6,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/06_par_o_impar.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-10/06_par_o_impar.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Par o impar\" -> \"Parell o senar\"\n\"Ronda 2 de 7\" -> \"Ronda 2 de 7\"\n\"Aciertos: 1 de 3\" -> \"Encerts: 1 de 3\"\n\"Par\" -> \"Parell\"\n\"Impar\" -> \"Senar\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-10/07_secuencia",
+      "lang": "ingles",
+      "profile": "tablet-10",
+      "scene": 7,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/07_secuencia.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-10/07_secuencia.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Secuencia\" -> \"Sequence\"\n\"Ronda 2 de 5\" -> \"Round 2 of 5\"\n\"Descartar\" -> \"Discard\"\n\"Guardar\" -> \"Keep\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-10/07_secuencia",
+      "lang": "catalan",
+      "profile": "tablet-10",
+      "scene": 7,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/07_secuencia.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-10/07_secuencia.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Secuencia\" -> \"Seqüència\"\n\"Ronda 2 de 5\" -> \"Ronda 2 de 5\"\n\"Descartar\" -> \"Descartar\"\n\"Guardar\" -> \"Guardar\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-10/08_superior_o_inferior",
+      "lang": "ingles",
+      "profile": "tablet-10",
+      "scene": 8,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/08_superior_o_inferior.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-10/08_superior_o_inferior.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Higher or lower\"\n\"Ronda 1 de 3\" -> \"Round 1 of 3\"\n\"Inferior\" -> \"Lower\"\n\"Superior\" -> \"Higher\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-10/08_superior_o_inferior",
+      "lang": "catalan",
+      "profile": "tablet-10",
+      "scene": 8,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/08_superior_o_inferior.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-10/08_superior_o_inferior.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Superior o inferior\"\n\"Ronda 1 de 3\" -> \"Ronda 1 de 3\"\n\"Inferior\" -> \"Inferior\"\n\"Superior\" -> \"Superior\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-10/09_pantalla_inicial",
+      "lang": "ingles",
+      "profile": "tablet-10",
+      "scene": 9,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/09_pantalla_inicial.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-10/09_pantalla_inicial.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Jugar\" -> \"Play\"\n\"Reglas\" -> \"Rules\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-10/09_pantalla_inicial",
+      "lang": "catalan",
+      "profile": "tablet-10",
+      "scene": 9,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/09_pantalla_inicial.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-10/09_pantalla_inicial.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Jugar\" -> \"Jugar\"\n\"Reglas\" -> \"Regles\"\n\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "ingles/tablet-10/10_cartas_ganadas",
+      "lang": "ingles",
+      "profile": "tablet-10",
+      "scene": 10,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/10_cartas_ganadas.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/ingles/tablet-10/10_cartas_ganadas.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: English. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Higher or lower\"\n\"¡Enhorabuena!\" -> \"Congratulations!\"\n\"Has ganado cartas\" -> \"You won cards\"\n\"Relanzar uno\" -> \"Reroll one\"\n\"Elige un dado y vuelve a lanzarlo\" -> \"Choose a die and roll it again\"\n\"Continuar\" -> \"Continue\"\nKeep three overlapping reward cards. Translate only the visible foreground card, leave partially occluded cards occluded.\nAll other visuals unchanged.",
+      "status": "pending"
+    },
+    {
+      "id": "catalan/tablet-10/10_cartas_ganadas",
+      "lang": "catalan",
+      "profile": "tablet-10",
+      "scene": 10,
+      "source": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/tablet-10/10_cartas_ganadas.png",
+      "dest": "C:/Users/echar/AndroidStudioProjects/SaikoroDojo/store-listing/captures-2026-09-18/idiomas/catalan/tablet-10/10_cartas_ganadas.png",
+      "prompt": "Use case: text-localization. Image 1 is the EDIT TARGET, an actual Dice Deck game screenshot, not a loose style reference. Edit only the language of the existing texts. Preserve original composition, typography, same font sizes and weights (bold squared block headings; thin squared sans descriptions), colors, alignment, baselines, line spacing and hierarchy. Preserve every non-text pixel as closely as possible: exact white dice, dice numbers on ALL visible faces, gold result numerals, selected-dice outlines, cards, gold borders, icons, shadows, gradients, buttons and mats. Do not move or enlarge UI elements to fill empty space. Background must stay the SAME flat solid navy as source, no added grain, texture or shading. Keep numbers and counters exactly unchanged, including 16, 25, dice values and card counts. Keep DICE DECK and Blackjack unchanged. Translate only the text listed below; no new content. No added device frame, system bars, watermark, decorations or headings outside the screenshot. Return ONE complete portrait screenshot, not a collage.\nLanguage: Catalan. Canvas: preserve 1600x2560, aspect ratio 5:8, and this exact tablet-10 UI layout and relative scale.\nExact replacements:\n\"Superior o inferior\" -> \"Superior o inferior\"\n\"¡Enhorabuena!\" -> \"Enhorabona!\"\n\"Has ganado cartas\" -> \"Has guanyat cartes\"\n\"Relanzar uno\" -> \"Rellançar un dau\"\n\"Elige un dado y vuelve a lanzarlo\" -> \"Tria un dau i torna'l a tirar\"\n\"Continuar\" -> \"Continuar\"\nKeep three overlapping reward cards. Translate only the visible foreground card, leave partially occluded cards occluded.\nAll other visuals unchanged.",
+      "status": "pending"
+    }
+  ]
+}

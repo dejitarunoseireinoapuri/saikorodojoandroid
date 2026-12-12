@@ -32,12 +32,14 @@ import com.dejitarunoseireinoapuri.saikorodojo.ui.components.MetallicIconButton
 @Composable
 fun SettingsRoute(
     onNavigateBack: () -> Unit,
-    onManageAdsClick: () -> Unit
+    onManageAdsClick: () -> Unit,
+    onPrivacyPolicyClick: () -> Unit
 ) {
     BackHandler(onBack = onNavigateBack)
     SettingsScreen(
         onNavigateBack = onNavigateBack,
-        onManageAdsClick = onManageAdsClick
+        onManageAdsClick = onManageAdsClick,
+        onPrivacyPolicyClick = onPrivacyPolicyClick
     )
 }
 
@@ -47,7 +49,8 @@ fun SettingsScreen(
     modifier: Modifier = Modifier,
     contentPadding: PaddingValues = PaddingValues(),
     onNavigateBack: () -> Unit,
-    onManageAdsClick: () -> Unit
+    onManageAdsClick: () -> Unit,
+    onPrivacyPolicyClick: () -> Unit
 ) {
     Scaffold(
         modifier = modifier
@@ -101,6 +104,23 @@ fun SettingsScreen(
             ) {
                 Text(
                     text = stringResource(R.string.settings_manage_ads_button),
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                    color = MaterialTheme.colorScheme.onPrimary
+                )
+            }
+            MetallicButton(
+                onClick = onPrivacyPolicyClick,
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = MaterialTheme.colorScheme.primary,
+                    contentColor = MaterialTheme.colorScheme.onPrimary
+                ),
+                shape = RoundedCornerShape(20.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(64.dp)
+            ) {
+                Text(
+                    text = stringResource(R.string.settings_privacy_policy_button),
                     style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
                     color = MaterialTheme.colorScheme.onPrimary
                 )
